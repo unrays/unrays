@@ -11,6 +11,13 @@ I’m a computer science student from Québec, Canada. I started programming in 
 </p>
 
 
+<p align="center">
+  Creator of <b>Exotic CRTP &amp; SPO</b> · Core Maintainer of <b>Prysma</b>
+  <br>
+  <sub>Compilers · Templates · Concurrency · SIMD · Microarchitecture</sub>
+</p>
+
+
 
 
 My technical interests lie at the intersection of **programming languages, compiler technology, and computer architecture**, with a particular emphasis on understanding how software abstractions translate into machine-level behavior.
@@ -24,7 +31,10 @@ I enjoy investigating the relationship between **C++ source code, compiler optim
 
 Outside of programming, I’ve studied **classical piano for 10+ years**, including several at the Conservatoire de musique de Rimouski. I have a huge obsession with **J. S. Bach**.
 
-**[LinkedIn](https://ca.linkedin.com/in/f%C3%A9lix-olivier-dumas-825231394)** · **Discord:** `ferikessu`
+
+
+
+<!--  **[LinkedIn](https://ca.linkedin.com/in/f%C3%A9lix-olivier-dumas-825231394)** · **Discord:** `ferikessu` -->
 
 
 
