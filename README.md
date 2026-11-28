@@ -15,10 +15,12 @@ I’m a computer science student from Québec, Canada. I started programming in 
 
 <br>
 
-<p align="center">
+<h3 align="center">
   Creator of <b>Exotic CRTP &amp; SPO</b> · Core Maintainer of <b>Prysma</b>
-  <br>
-  <sub>Compilers · Templates · Concurrency · SIMD · Microarchitecture</sub>
+</h3>
+
+<p align="center">
+  Compilers · Templates · Concurrency · SIMD · Microarchitecture
 </p>
 
 <br>
