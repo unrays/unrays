@@ -24,7 +24,7 @@ I’m a computer science student from Québec, Canada. I started programming in 
 </p>
 
 <br>
-
+<br>
 
 My technical interests lie at the intersection of **programming languages, compiler technology, and computer architecture**, with a particular emphasis on understanding how software abstractions translate into machine-level behavior.
    
