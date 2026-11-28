@@ -2,6 +2,8 @@
 
 I’m a computer science student from Québec, Canada. I started programming in **fall 2023** during my DEC in Computer Science and began exploring **modern C++** in fall 2025.
 
+
+<!-- 
 <p align="center">
 <picture>
 
@@ -9,6 +11,7 @@ I’m a computer science student from Québec, Canada. I started programming in 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;color=FB016B&amp;pause=1200&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Creator+of+Exotic+CRTP+%26+SPO;Modern+C%2B%2B+%26+Systems+Programming;Template+Metaprogramming;Compiler+Engineering;Concurrency+%26+Memory+Models;SIMD+%26+Vectorization;CPU+Microarchitecture" alt="Typing Animation" />
 </picture>
 </p>
+-->
 
 
 <p align="center">
