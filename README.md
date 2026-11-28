@@ -13,6 +13,7 @@ I’m a computer science student from Québec, Canada. I started programming in 
 </p>
 -->
 
+<br>
 
 <p align="center">
   Creator of <b>Exotic CRTP &amp; SPO</b> · Core Maintainer of <b>Prysma</b>
@@ -20,7 +21,7 @@ I’m a computer science student from Québec, Canada. I started programming in 
   <sub>Compilers · Templates · Concurrency · SIMD · Microarchitecture</sub>
 </p>
 
-
+<br>
 
 
 My technical interests lie at the intersection of **programming languages, compiler technology, and computer architecture**, with a particular emphasis on understanding how software abstractions translate into machine-level behavior.
