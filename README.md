@@ -1,6 +1,6 @@
 # Hi, I'm Félix-Olivier
 
-I’m a computer science student from Québec, Canada. I started programming in **fall 2023** during my DEC in Computer Science and began exploring **modern C++** in fall 2025.
+I’m a 20 yo computer science student from Québec, Canada. I started programming in **fall 2023** during my DEC in Computer Science and began exploring **modern C++** in fall 2025.
 
 
 <!-- 
